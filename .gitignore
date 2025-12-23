@@ -1,0 +1,104 @@
+.env
+secrets\
+README psql.md
+
+# ===========================
+# PYTHON
+# ===========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.swp
+*.swo
+
+# Виртуальные окружения
+venv/
+.env/
+.asr-env/
+asr-env/
+*/asr-env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ===========================
+# SECRET FILES
+# ===========================
+# Google Service Accounts, токены и ключи
+secrets/
+*.json
+*.key
+*.pem
+*.crt
+
+# ===========================
+# PROJECT DATA
+# ===========================
+# Аудио
+data/audio_incoming/
+data/audio_processed/
+*.wav
+*.mp3
+*.ogg
+
+# Логи
+logs/
+*.log
+
+# Временные файлы анализа
+tmp/
+temp/
+
+# ===========================
+# ML / MODEL FILES
+# ===========================
+# Модели Whisper / WhisperX / Faster-Whisper / T-One
+models/
+*.pt
+*.bin
+*.onnx
+*.ckpt
+*.safetensors
+
+# Кеши HF / Torch
+~/.cache/
+.cache/
+huggingface/
+hf_cache/
+torch_cache/
+triton_cache/
+
+# ===========================
+# OS / EDITOR FILES
+# ===========================
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# ===========================
+# BUILD ARTIFACTS
+# ===========================
+build/
+dist/
+*.egg-info/
+.git
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+asr-env/
+.venv/
+venv/
+
+data/
+secrets/
+.env
+*.env
+.env.*

@@ -1,0 +1,16 @@
+.git
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+asr-env/
+.venv/
+venv/
+
+data/
+secrets/
+.env
+*.env
+.env.*

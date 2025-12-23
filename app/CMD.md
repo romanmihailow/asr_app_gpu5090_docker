@@ -1,0 +1,1 @@
+curl -X POST http://localhost:8000/transcribe   -H "Content-Type: application/json"   -d '{"audio_path":"/data/audio/mix_13003_16e001__2025_11_25__08_34_21_803.mp3","model_name":"whisper-large-v3-turbo"}'

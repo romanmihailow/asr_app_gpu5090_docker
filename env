@@ -1,0 +1,8 @@
+PGDATABASE=callsense_db
+PGUSER=callsense_app
+PGPASSWORD=888888Aa!
+PGHOST=127.0.0.1
+PGPORT=5432
+
+GOOGLE_SERVICE_ACCOUNT_FILE=/home/adminprofteh/projects/asr-pipeline/secrets/profteh2025-474012-124aa38c890a.json
+GOOGLE_SHEET_URL=https://docs.google.com/spreadsheets/d/1sHujQB_bcjDRS3d6nEiiUJ8caT0Ed8GIsmXKwMyC6Nw/edit?gid=475835335#gid=475835335

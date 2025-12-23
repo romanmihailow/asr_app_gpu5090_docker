@@ -1,0 +1,34 @@
+services:
+  asr_service:
+    build:
+      context: /home/adminprofteh/projects/asr-pipeline
+      dockerfile: Dockerfile
+    container_name: asr_service
+    restart: unless-stopped
+
+    ports:
+      - "8000:8000"
+
+    gpus: all
+
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+
+    shm_size: "2g"
+
+    ulimits:
+      memlock: -1
+      stack: 67108864
+
+    volumes:
+      - /mnt/data/audio:/data/audio:ro
+      - /mnt/data/whisper-cache:/root/.cache/whisper
+
+
+    networks:
+      - postgres_postgres_network
+
+networks:
+  postgres_postgres_network:
+    external: true
